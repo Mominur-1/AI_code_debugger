@@ -14,7 +14,7 @@ An AI-powered Streamlit application that detects bugs and errors in your code di
 
 ## 🚀 Live Demo
 
-App URL: https://your-app-name.streamlit.app
+App URL: https://ai-code-fix.streamlit.app/
 
 Click the link above to try the app!
 
